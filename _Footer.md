@@ -1,1 +1,1 @@
-Hackermen Hotel Management System - A Passionate Developers' Project
+Hackermen Hotel Management System - A project from passionate developers
