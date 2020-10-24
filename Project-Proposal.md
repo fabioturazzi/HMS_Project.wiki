@@ -17,7 +17,7 @@
 The main objective of this project is to ease and simplify the management of resources and services for the hospitality industry, moreover, offer additional online services for guests.  
 The project focuses on attending hotel companies, offering integrated features like checking room availability and online booking for guests. Also, staff can do check-ins, check-outs, invoicing, scheduling meeting rooms, and checking availability and reserving tables on hotel restaurants. 
 There are some competitors in this industry like Cloud Beds, which offers hotel management systems and support in different languages. Its platform provides a booking engine, revenue management, and property management system. Another company is the Little Hotelier, it calls the platform an all-in-one business solution, providing front desk features, online booking, and website builder. To differentiate from these companies, this project will focus on the local industry, providing tax calculation for some Canadian Provinces when invoicing. Also, front desk features and online booking will be separated, providing more security for users and staff while still allowing access to customers in the system.  
-\
+  
 ### The project will provide the following major functions:
 \
 **Online booking:**  
