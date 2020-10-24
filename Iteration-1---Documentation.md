@@ -2,7 +2,7 @@
 
 # Hackermen Iteration 1 - Documentation
 This page is dedicated to the documentation from the first release of Hackermen Hotel Management System. The documentation includes:
-* Features delivered
+* Developed Features
 * Activity Diagrams
 * Complete Use cases
 
