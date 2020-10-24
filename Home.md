@@ -1,4 +1,4 @@
-
+https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/GroupPhoto.png?raw=true
 # Welcome to the Hackermen_Project wiki!
 
 We are a team of aspiring developers working together with the goal of developing a Hotel Management System software.
