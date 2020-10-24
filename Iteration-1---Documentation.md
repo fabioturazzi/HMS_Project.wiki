@@ -11,7 +11,7 @@ This page is dedicated to the documentation from the first release of Hackermen 
 ![Iteration 1 - Features](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/Iteration%201%20-%20Features.png?raw=true)
 
 ## Iteration 1 - Activity Diagrams
-### Registration
+### Sign Up (Registration)
 
 ### Authentication
 
