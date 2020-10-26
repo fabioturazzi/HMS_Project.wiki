@@ -31,5 +31,50 @@ This page is dedicated to the documentation from the first release of Hackermen 
 
 ## Use Cases - Description:
 
-### Use case _____...
+### Registration/Sign Up
+Primary Actors: Customer.
+Secondary Actors: Staff.
+Preconditions: System has been set to accept and register new customers with intent to access it.
+Postcondition: User registered with profile information.
+Primary Path: User selects Register/Sign up option, inputs profile information, submits, triggering a new registration.
+Alternate Path: Staff/admin accesses restricted account management interface and adds new user. This path is necessary for the creation of accounts with staff privileges.
+Data created:
+* Customer personal, username, password, and recovery information.
+* Staff data, username, password, and recovery information.
 
+### Login (Authentication and Forgot Password)
+
+Primary Actor: Customers, Staff
+Preconditions:  User must be registered on the System. System should be prepared to check information provided (Username and password), compare with data stored, and return a status.
+Postconditions: User authenticated on the system, or not allowed to access until provides a valid username and password.
+Primary Path: User input username and password previous registered to have access on the System.
+Exception Path 1: User put wrong username and/or password and receives a message on screen that it does not have access to the System.
+Exception Path 2: User does not remember its password and needs to reset it. System is prepared to reset user password based on the username and recovery information.
+Data acquired:
+* Username and password.
+
+### Customer Profile (View and edit)
+Primary Actors: Customer.
+Preconditions: User logged in and has intention to change profile information.
+Postcondition: User logged in with new profile information.
+Primary Path: User selects Edit Profile option, inputs new information, and submits.
+Alternate Path: User selects reset password option, inputs old and new password, and submits.
+Data updated:
+* Customer personal, username, password, and recovery information.
+* Staff data, username, password, and recovery information. 
+
+### Manage Staff
+Primary Actor: Staff.
+Preconditions: User logged in with account possessing staff/admin privileges. System prepared with access control over services and resources.
+Postcondition: New staff user added or existing entry of staff user altered.
+Primary Path: Staff/administrator accesses interface to edit or consult entries from the system, then adds or edits information for other staffs to access the system.
+Data acquired, updated, deleted, and created:
+* Staff account information.
+
+### Manage Customers
+Primary Actor: Staff.
+Preconditions: User logged in with account possessing staff/admin privileges. System prepared with access control over services and resources.
+Postcondition: New customer user added or existing entry of customer user altered.
+Primary Path: Staff/administrator accesses interface to edit or consult entries from the system, then adds or edits information for customers.
+Data acquired, updated, deleted, and created:
+* Customer account information.
