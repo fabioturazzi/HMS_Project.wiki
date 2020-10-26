@@ -84,7 +84,7 @@ This page is dedicated to the documentation from the first release of Hackermen 
 
 * Staff data, username, password, and recovery information. 
 
-### Manage Staff
+### Staff Management
 **Primary Actor:** Staff.
 
 **Preconditions:** User logged in with account possessing staff/admin privileges. System prepared with access control over services and resources.
@@ -97,7 +97,7 @@ This page is dedicated to the documentation from the first release of Hackermen 
 
 * Staff account information.
 
-### Manage Customers
+### Customers Management
 **Primary Actor:** Staff.
 
 **Preconditions:** User logged in with account possessing staff/admin privileges. System prepared with access control over services and resources.
