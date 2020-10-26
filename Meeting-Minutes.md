@@ -1,1 +1,1 @@
-https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Meeting%20Minutes.pdf
+https://docs.google.com/viewer?url=https://raw.githubusercontent.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Meeting%20Minutes.pdf
