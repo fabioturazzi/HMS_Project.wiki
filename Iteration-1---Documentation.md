@@ -113,4 +113,4 @@ This page is dedicated to the documentation from the first release of Hackermen 
 # Meeting Minutes
 ## Find attached the Meeting Minutes Report
 
-[Meeting Minutes](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Meeting%20Minutes/Meeting%20Minutes.pdf "Meeting Minutes PDF")
+[Meeting Minutes PDF](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Meeting%20Minutes/Meeting%20Minutes.pdf "Meeting Minutes PDF")
