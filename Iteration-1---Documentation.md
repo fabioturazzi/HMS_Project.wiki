@@ -109,3 +109,8 @@ This page is dedicated to the documentation from the first release of Hackermen 
 **Data acquired, updated, deleted, and created:**
 
 * Customer account information.
+
+# Meeting Minutes
+## Find attached the Meeting Minutes Report
+
+[Meeting Minutes](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Meeting%20Minutes/Meeting%20Minutes.pdf "Meeting Minutes PDF")
