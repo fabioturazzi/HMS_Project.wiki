@@ -1,7 +1,10 @@
 ![GroupPhoto](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/GroupPhoto.png?raw=true)
 
 # Hackermen Iteration 1 - Documentation
-This page is dedicated to the documentation from the first release of Hackermen Hotel Management System. The documentation includes:
+This page is dedicated to the documentation from the first release of Hackermen Hotel Management System. Access the video describing all our use cases in the link below:
+* https://www.youtube.com/watch?v=b8wrqpD4RzQ&feature=youtu.be&ab_channel=FabioTurazzi
+
+This documentation covers:
 * Developed Features
 * Activity Diagrams
 * Complete Use cases
