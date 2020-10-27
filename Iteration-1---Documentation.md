@@ -40,8 +40,6 @@ This documentation covers:
 
 ## Use Cases - Description:
 
-***
-
 ### Registration/Sign Up
 **Primary Actors:** Customer.
 
