@@ -12,7 +12,7 @@ This page is dedicated to the documentation from the first release of Hackermen 
 
 ## Iteration 1 - Activity Diagrams
 ### Sign Up (Registration)
-
+![](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/Sign%20Up.png)
 ### Authentication
 
 ### Forgot Password
