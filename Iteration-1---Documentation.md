@@ -40,6 +40,8 @@ This documentation covers:
 
 ## Use Cases - Description:
 
+***
+
 ### Registration/Sign Up
 **Primary Actors:** Customer.
 
@@ -59,6 +61,8 @@ This documentation covers:
 
 * Staff data, username, password, and recovery information.
 
+***
+
 ### Login (Authentication and Forgot Password)
 **Primary Actor:** Customers, Staff.
 
@@ -75,6 +79,8 @@ This documentation covers:
 **Data acquired:**
 
 * Username and password.
+
+***
 
 ### Customer Profile (View and edit)
 **Primary Actors:** Customer.
@@ -93,6 +99,8 @@ This documentation covers:
 
 * Staff data, username, password, and recovery information. 
 
+***
+
 ### Staff Management
 **Primary Actor:** Staff.
 
@@ -106,6 +114,8 @@ This documentation covers:
 
 * Staff account information.
 
+***
+
 ### Customers Management
 **Primary Actor:** Staff.
 
@@ -118,6 +128,8 @@ This documentation covers:
 **Data acquired, updated, deleted, and created:**
 
 * Customer account information.
+
+***
 
 # Meeting Minutes
 ## Find attached the Meeting Minutes Report
