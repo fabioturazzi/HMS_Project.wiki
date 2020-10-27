@@ -12,19 +12,25 @@ This page is dedicated to the documentation from the first release of Hackermen 
 
 ## Iteration 1 - Activity Diagrams
 ### Sign Up (Registration)
-![](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/Sign%20Up.png)
+![Sign Up Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/Sign%20Up.png)
+
 ### Authentication
+![Authentication Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/AD-Authentication.jpg)
 
 ### Forgot Password
+![Forgot Password Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/AD-ForgotPassword.jpg)
 
 ### Manage Customers (Account Management)
+![Manage Customer Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/Manage%20Customer.png)
 
 ### Manage Staff (Account Management)
+![Manage Staff Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/Manage%20Staff.png)
 
 ### View/Edit Profile
+![View/Edit Profile Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/ViewEdit%20AD.png)
 
 ### Reset Password
-
+![Reset Password Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/ResetPass%20From%20Prof%20AD.png)
 
 ## Iteration 1 - Use Cases
 ![General Use Case](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Proposal/UseCase.png?raw=true)
