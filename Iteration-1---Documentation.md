@@ -18,10 +18,10 @@ This documentation covers:
 ![Sign Up Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/Sign%20Up.png)
 
 ### Authentication
-![Authentication Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/AD-Authentication.jpg)
+![Authentication Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/AD-Authentication-v1.1.png)
 
 ### Forgot Password
-![Forgot Password Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/AD-ForgotPassword.jpg)
+![Forgot Password Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/AD-ForgotPassword-v1.1.png)
 
 ### Manage Customers (Account Management)
 ![Manage Customer Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/Manage%20Customer.png)
