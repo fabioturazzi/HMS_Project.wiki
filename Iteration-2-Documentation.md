@@ -24,6 +24,18 @@ This documentation covers:
 ### Manage Room Types
 ![Manage Room Types Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-ManageRoomTypes.jpg?raw=true)
 
+### Manage Room
+![Manage Room Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-ManageRooms.jpg?raw=true)
+
+### Search Rooms
+![Search Rooms Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-SearchRooms.jpg?raw=true)
+
+### See Booking
+![See Booking Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-SeeBooking.jpg?raw=true)
+
+### Upload Photos
+![Upload Photos Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-UploadPhotos.jpg?raw=true)
+
 ## Iteration 2 - Use Cases
 UPDATED IMAGE FOR USE CASE
 
@@ -34,8 +46,29 @@ PUT HERE THE USE CASE DESCRIPTIONS
 ***
 
 ## Risk Register:
-PUT HERE RISK REGISTER IMAGES
+![Risk Table](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/RiskRegister/RiskTable.jpg?raw=true)
 
+***
+
+![RMMM-1](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/RiskRegister/RMMM-1.jpg?raw=true)
+
+***
+
+![RMMM-2](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/RiskRegister/RMMM-2.jpg?raw=true)
+
+***
+
+![RMMM-3](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/RiskRegister/RMMM-3.jpg?raw=true)
+
+***
+
+![RMMM-4](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/RiskRegister/RMMM-4.jpg?raw=true)
+
+***
+
+![RMMM-5](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/RiskRegister/RMMM-5.jpg?raw=true)
+
+***
 
 # Meeting Minutes
 ## Find attached the Meeting Minutes Report
