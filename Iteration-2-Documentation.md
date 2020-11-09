@@ -12,11 +12,17 @@ This documentation covers:
 
 
 ## Iteration 2 - Developed Features
-* DEVELOPED FEATURES IMAGE
+![Iteration 2 - Features](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/Schedule/ProjectSchedule-Iteration2.jpeg?raw=true)
 
 ## Iteration 2 - Sequence Diagrams
-### SEQUENCE DIAGRAM TITLE
-SEQUENCE DIAGRAM IMAGE
+### Booking Room
+![Booking Room Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-BookingRoom.jpg?raw=true)
+
+### Delete Booking
+![Delete Booking Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-DeleteBooking.jpg?raw=true)
+
+### Manage Room Types
+![Manage Room Types Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-ManageRoomTypes.jpg?raw=true)
 
 ## Iteration 2 - Use Cases
 UPDATED IMAGE FOR USE CASE
