@@ -8,6 +8,7 @@ This documentation covers:
 * Developed Features
 * Sequence Diagrams
 * Complete Use cases
+* Risk Register
 
 
 ## Iteration 2 - Developed Features
@@ -25,6 +26,10 @@ PUT HERE THE USE CASE DESCRIPTIONS
 ### TITLE
 
 ***
+
+## Risk Register:
+PUT HERE RISK REGISTER IMAGES
+
 
 # Meeting Minutes
 ## Find attached the Meeting Minutes Report
