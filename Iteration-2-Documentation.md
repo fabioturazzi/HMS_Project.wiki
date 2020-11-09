@@ -37,7 +37,7 @@ This documentation covers:
 ![Upload Photos Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-UploadPhotos.jpg?raw=true)
 
 ## Iteration 2 - Use Cases
-UPDATED IMAGE FOR USE CASE
+![Use Case](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/UseCase/UseCase.jpg?raw=true)
 
 ## Use Cases - Description:
 PUT HERE THE USE CASE DESCRIPTIONS
