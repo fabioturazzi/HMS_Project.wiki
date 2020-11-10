@@ -11,37 +11,56 @@ This documentation covers:
 * Risk Register
 * Unit Testing / System Testing
 
+***
 
 ## Iteration 2 - Developed Features
 ![Iteration 2 - Features](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/Schedule/ProjectSchedule-Iteration2.jpeg?raw=true)
+
+***
 
 ## Iteration 2 - Sequence Diagrams
 ### Booking Room
 ![Booking Room Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-BookingRoom.jpg?raw=true)
 
+***
 ### Delete Booking
 ![Delete Booking Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-DeleteBooking.jpg?raw=true)
+***
 
 ### Manage Room Types
 ![Manage Room Types Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-ManageRoomTypes.jpg?raw=true)
 
+***
+
 ### Manage Room
 ![Manage Room Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-ManageRooms.jpg?raw=true)
+
+***
 
 ### Search Rooms
 ![Search Rooms Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-SearchRooms.jpg?raw=true)
 
+***
+
 ### See Booking
 ![See Booking Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-SeeBooking.jpg?raw=true)
+
+***
 
 ### Upload Photos
 ![Upload Photos Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-UploadPhotos.jpg?raw=true)
 
+***
+
 ### Manage Bookings
 PUT THE LINK FOR THE IMAGE HERE
 
+***
+
 ## Iteration 2 - Use Cases
 ![Use Case](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/UseCase/UseCase.jpg?raw=true)
+
+***
 
 ## Use Cases - Description:
 ### Searching/Booking Rooms (Features - Searching Rooms / Booking Rooms / Cancelling Bookings)
@@ -53,6 +72,7 @@ PUT THE LINK FOR THE IMAGE HERE
 * Exception Path 2: After a successful reservation, user selects the Cancel Booking option in the reservation information screen, removing the entry.
 
 ***
+
 ### Register Check-in/Check-out/Register Payment (Features - Manage Bookings)
 * Actors: Staff.
 * Preconditions: Corresponding customer has to have an active reservation. 
@@ -68,6 +88,8 @@ PUT THE LINK FOR THE IMAGE HERE
 * Postcondition: Entries from system edited.
 * Primary Path: Staff accesses interface to edit or consult entries from the system. Staff adds or edits rooms, facilities, amenities and users.
 
+***
+
 ### File Systems Connection - Hotel Room Photo Upload
 DESCRIBE IT HERE
 
@@ -81,6 +103,8 @@ DESCRIBE IT HERE
 ## Iteration 2 - Risk Management
 
 ![Risk Table](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/RiskRegister/RiskTable.jpg?raw=true)
+
+***
 
 ![RMMM-1](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/RiskRegister/RMMM-1.jpg?raw=true)
 
