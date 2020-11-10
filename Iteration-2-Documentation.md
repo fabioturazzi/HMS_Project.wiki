@@ -9,6 +9,7 @@ This documentation covers:
 * Sequence Diagrams
 * Complete Use cases
 * Risk Register
+* Unit Testing / System Testing
 
 
 ## Iteration 2 - Developed Features
@@ -35,6 +36,9 @@ This documentation covers:
 
 ### Upload Photos
 ![Upload Photos Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-UploadPhotos.jpg?raw=true)
+
+### Manage Bookings
+PUT THE LINK FOR THE IMAGE HERE
 
 ## Iteration 2 - Use Cases
 ![Use Case](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/UseCase/UseCase.jpg?raw=true)
@@ -64,11 +68,6 @@ This documentation covers:
 * Postcondition: Entries from system edited.
 * Primary Path: Staff accesses interface to edit or consult entries from the system. Staff adds or edits rooms, facilities, amenities and users.
 
-## Risk Register:
-![Risk Table](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/RiskRegister/RiskTable.jpg?raw=true)
-
-***
-
 ### File Systems Connection - Hotel Room Photo Upload
 DESCRIBE IT HERE
 
@@ -80,6 +79,8 @@ DESCRIBE IT HERE
 ***
 
 ## Iteration 2 - Risk Management
+
+![Risk Table](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/RiskRegister/RiskTable.jpg?raw=true)
 
 ![RMMM-1](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/RiskRegister/RMMM-1.jpg?raw=true)
 
