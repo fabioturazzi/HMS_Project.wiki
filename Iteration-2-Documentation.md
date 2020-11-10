@@ -104,5 +104,5 @@ DESCRIBE IT HERE
 
 ## Meeting Minutes
 ### Find attached the Meeting Minutes Report
-UPDATE MEETING MINUTES FILE
+MEETING MINUTES FILE
 [Meeting Minutes PDF](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Meeting%20Minutes/Meeting%20Minutes.pdf "Meeting Minutes PDF")
