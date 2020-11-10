@@ -2,14 +2,14 @@
 
 # Hackermen Iteration 2 - Documentation
 This page is dedicated to the documentation from the second release of Hackermen Hotel Management System. Access the video describing all our use cases in the link below:
-* PUT HERE VIDEO LINK
+* https://www.youtube.com/watch?v=ZyGBZh7v6XY&feature=youtu.be&ab_channel=FabioTurazzi
 
 This documentation covers:
 * Developed Features
 * Sequence Diagrams
 * Complete Use cases
 * Risk Register
-* Unit Testing / System Testing
+* Unit Testing / Iteration Testing / System Testing
 
 ***
 
@@ -89,16 +89,18 @@ This documentation covers:
 
 ***
 
-### Manage Rooms, Amenities, Users (Features - Room Management / Room Type Management)
+### Manage Rooms, Amenities, Room Types, Bookings (Features - Room Management / RoomType Management / Manage Bookings)
 * Actors: Staff.
 * Preconditions: User logged in with account possessing staff/admin privileges.
 * Postcondition: Entries from system edited.
-* Primary Path: Staff accesses interface to edit or consult entries from the system. Staff adds or edits rooms, facilities, amenities and users.
-
+* Primary Path: Staff accesses interface to edit or consult entries from the system. Staff adds or edits rooms, amenities and bookings.
 ***
 
 ### File Systems Connection - Hotel Room Photo Upload
-DESCRIBE IT HERE
+* Actors: Staff.
+* Preconditions: User logged in with account possessing staff/admin privileges.
+* Postcondition: Photo added to a RoomType in the system.
+* Primary Path: Staff accesses Manage RoomType interface. Staff uploads a photo from File System and system registers it for a Room Type.
 
 ***
 
