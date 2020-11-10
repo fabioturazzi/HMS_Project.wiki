@@ -53,7 +53,14 @@ This documentation covers:
 ***
 
 ### Manage Bookings
-PUT THE LINK FOR THE IMAGE HERE
+
+![View all Bookings (Staff)](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-Show%20Bookings%20(Staff).PNG)
+
+![Create Booking (Staff)](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-Create%20Booking%20(Staff).PNG)
+
+![Delete Booking (Staff)](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-Delete%20Booking%20(Staff).PNG)
+
+![Edit Booking (Staff)](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-Edit%20Booking%20(Staff).PNG)
 
 ***
 
