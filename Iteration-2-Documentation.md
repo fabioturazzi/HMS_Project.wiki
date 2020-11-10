@@ -40,13 +40,37 @@ This documentation covers:
 ![Use Case](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/UseCase/UseCase.jpg?raw=true)
 
 ## Use Cases - Description:
-PUT HERE THE USE CASE DESCRIPTIONS
-### TITLE
+### Searching/Booking Rooms (Features - Searching Rooms / Booking Rooms / Cancelling Bookings)
+* Actors: Customer, Staff 
+* Preconditions: User has to be logged in.
+* Postcondition: User booked a room.
+* Primary Path: User searches for rooms, defining search filters like dates and room types. List of rooms available by type is displayed, to which user selects “Book” option, and submits. New reservation information is now listed on user’s profile.
+* Exception Path 1: User browses search and does not find rooms available for the desired date.
+* Exception Path 2: After a successful reservation, user selects the Cancel Booking option in the reservation information screen, removing the entry.
+
+***
+### Register Check-in/Check-out/Register Payment (Features - Manage Bookings)
+* Actors: Staff.
+* Preconditions: Corresponding customer has to have an active reservation. 
+* Postcondition: Reservation status updated.
+* Primary Path: Customer requests staff for check-in/check-out/register payment. Staff (user) searches for active reservations and updates status, including detailed information. Before check-out, system checks an additional rule to ensure payment has been registered.
+* Exception Path: Customer requests check-out before registering payment. Staff (user) is not allowed to register check-out.
 
 ***
 
+### Manage Rooms, Amenities, Users (Features - Room Management / Room Type Management)
+* Actors: Staff.
+* Preconditions: User logged in with account possessing staff/admin privileges.
+* Postcondition: Entries from system edited.
+* Primary Path: Staff accesses interface to edit or consult entries from the system. Staff adds or edits rooms, facilities, amenities and users.
+
 ## Risk Register:
 ![Risk Table](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/RiskRegister/RiskTable.jpg?raw=true)
+
+***
+
+### File Systems Connection - Hotel Room Photo Upload
+DESCRIBE IT HERE
 
 ***
 
