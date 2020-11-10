@@ -106,11 +106,15 @@ This documentation covers:
 
 ## Iteration 2 - Unit, Integration and System Testing
 To validate the developed features, testing was performed using JUnit to assert correct behavior and interaction between classes. First, Unit Testing was performed on all model classes developed for this iteration, testing their methods and outputs:
+  
 ![Unit Testing](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/Test%20Results/Unit%20Testing.png?raw=true)
+  
 Since the communication between classes was implemented in the database logic, to test the Integration of Room and RoomType, JUnit tests were performed on the RoomDAOImpl class, checking the correct addition of Rooms and Room Types. Similarly, by testing BookingDAOImpl class, we tested the integration between Users, Bookings, Rooms, and Room Types, since they are all referenced in a Booking entry.
+  
 Lastly, the tests from BookingDAOImpl also contemplated a System Test (seen on the sysTestingBookingWorkflow() result below). For this one, we plotted the complete workflow of a User attempting to add a Booking on an unavailable date, then scheduling a Booking on an available date. Boundaries were also testing to verify date ranges during the availability checks the system does.
+  
 ![Integration and System Testing](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/Test%20Results/Iteration%20and%20System%20Testing.png?raw=true)
-
+  
 From this testing process, the following issues were identified and added to Github:
 * Null pointer exception when trying to edit a booking that has already checked out
 * Boundaries of range of dates in the booking verification should be inclusive
