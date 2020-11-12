@@ -2,7 +2,7 @@
 
 # Hackermen Iteration 2 - Documentation
 This page is dedicated to the documentation from the second release of Hackermen Hotel Management System. Access the video describing all our use cases in the link below:
-* https://www.youtube.com/watch?v=ZyGBZh7v6XY&feature=youtu.be&ab_channel=FabioTurazzi
+* https://youtu.be/qf_ric2dLe8
 
 This documentation covers:
 * Developed Features
