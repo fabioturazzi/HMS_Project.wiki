@@ -23,6 +23,7 @@ This documentation covers:
 ![Booking Room Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-BookingRoom.jpg?raw=true)
 
 ***
+
 ### Delete Booking
 ![Delete Booking Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-DeleteBooking.jpg?raw=true)
 ***
@@ -32,7 +33,7 @@ This documentation covers:
 
 ***
 
-### Manage Room
+### Manage Rooms
 ![Manage Room Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-ManageRooms.jpg?raw=true)
 
 ***
@@ -56,9 +57,21 @@ This documentation covers:
 
 ![View all Bookings (Staff)](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-Show%20Bookings%20(Staff).PNG)
 
+***
+
+### Create Bookings (Staff)
+
 ![Create Booking (Staff)](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-Create%20Booking%20(Staff).PNG)
 
+***
+
+### Delete Room Booking (Staff)
+
 ![Delete Booking (Staff)](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-Delete%20Booking%20(Staff).PNG)
+
+***
+
+### Edit Bookings (Staff)
 
 ![Edit Booking (Staff)](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-Edit%20Booking%20(Staff).PNG)
 
