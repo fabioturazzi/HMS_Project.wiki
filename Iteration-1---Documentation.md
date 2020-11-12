@@ -24,10 +24,10 @@ This documentation covers:
 ![Forgot Password Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/AD-ForgotPassword.jpg?raw=true)
 
 ### Manage Customers (Account Management)
-![Manage Customer Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/Manage%20Customer.png?raw=true)
+![Manage Customer Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/AD-Manage%20Customer%20v1.1.png?raw=true)
 
 ### Manage Staff (Account Management)
-![Manage Staff Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/Manage%20Staff.png?raw=true)
+![Manage Staff Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/AD-Manage%20Staff%20v1.1.png?raw=true)
 
 ### View/Edit Profile
 ![View/Edit Profile Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/ViewEdit%20AD.png)
