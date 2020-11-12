@@ -15,7 +15,7 @@ This documentation covers:
 
 ## Iteration 1 - Activity Diagrams
 ### Sign Up (Registration)
-![Sign Up Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/Sign%20Up.png?raw=true)
+![Sign Up Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/AD-Sign%20Upv1.1.png?raw=true)
 
 ### Authentication
 ![Authentication Activity Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%201/AD-Authentication.jpg?raw=true)
