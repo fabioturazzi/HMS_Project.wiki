@@ -15,7 +15,7 @@ The tasks selected for this process were categorized regarding their refactoring
 PHOTO OF THE TABLE
 
 ## Planned Schedule
-All Maintenance tasks were distributed throughout a 5 week period, considering their hour estimation do evenly separate the amount of work. The planned schedule can be seen in the Gantt chart below:
+All Maintenance tasks were distributed in sprints throughout a 5 week period, considering their hour estimation to divide the work volume evenly. The planned schedule can be seen in the Gantt chart below:
 
 PHOTO OF THE GANTT CHART
 
