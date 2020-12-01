@@ -18,7 +18,7 @@ This documentation covers:
 ***
 
 ## Iteration 3 - Manual Blackbox Tests
-Following table provides a description about how to perform manual tests for all features of Hotel Management System.
+Following table provides a description about the tests that we performed for all the features and also how to perform manual tests on Hotel Management System.
 
 <!--![Booking Room Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-BookingRoom.jpg?raw=true)-->
 
