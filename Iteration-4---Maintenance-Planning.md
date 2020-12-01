@@ -12,7 +12,7 @@ This documentation covers:
 ## Maintenance Tasks
 The tasks selected for this process were categorized regarding their refactoring focus and support category. The complete list of tasks can be seen in the table below:
 
-PHOTO OF THE TABLE
+![Maintenance Activities Table](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%204/Maintenance.png)
 
 ## Planned Schedule
 All Maintenance tasks were distributed in sprints throughout a 5 week period, considering their hour estimation to divide the work volume evenly. The planned schedule can be seen in the Gantt chart below:
