@@ -25,19 +25,19 @@ Following table provides a description about how to perform manual tests for all
 ***
 
 ## Iteration 3 - Automated Blackbox Tests
-Following images provide an overview for automated blackbox tests developed to check features of Iteration 3.
+In order to check the features developed for Iteration 3, we have created some automated tests using Selenium and importing it to the project. Please, find below the description for each test.
 
 ### Facilities Management
-<!--![Booking Room Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-BookingRoom.jpg?raw=true)-->
+Test creates a facility resource, asserting that the resource was created in the table.
 
 ***
 
 ### Generate Invoices
-<!--![Delete Booking Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-DeleteBooking.jpg?raw=true)-->
+Test selects option to generate an invoice, asserting that the file was created in the directory.
 ***
 
 ### Booking Facilities Resources
-<!--![Manage Room Types Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-ManageRoomTypes.jpg?raw=true)-->
+Test edits values on the first entry on the database, asserting that the information is changed after submitted.
 
 ***
 
