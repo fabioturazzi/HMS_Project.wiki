@@ -6,10 +6,9 @@ This page is dedicated to the documentation from the second release of Hackermen
 
 This documentation covers:
 * Developed Features
-* Sequence Diagrams
 * Complete Use cases
-* Manual Blackbox Tests
-* Automated Blackbox Tests
+* Manual Blackbox Testing
+* Automated Blackbox Testing
 
 ***
 
@@ -43,42 +42,34 @@ Following images provide an overview for automated blackbox tests developed to c
 ***
 
 ## Iteration 3 - Use Cases
-<!--![Use Case](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/UseCase/UseCase.jpg?raw=true)-->
+![Use Case](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/UseCase/UseCase.jpg?raw=true)
 
 ***
 
 ## Use Cases - Description:
-### Searching/Booking Rooms (Features - Searching Rooms / Booking Rooms / Cancelling Bookings)
-* Actors: Customer, Staff 
-* Preconditions: User has to be logged in.
-* Postcondition: User booked a room.
-* Primary Path: User searches for rooms, defining search filters like dates and room types. List of rooms available by type is displayed, to which user selects “Book” option, and submits. New reservation information is now listed on user’s profile.
-* Exception Path 1: User browses search and does not find rooms available for the desired date.
+### Facilities Management (Meeting Rooms and Restaurant)
+* Actors: Staff
+* Precondition: Staff must be logged in the system.
+* Postcondition: Either new meeting Room or Restaurant created on the system OR a desired alteration on an existing facility resource (Meeting Room or Restaurant)
+* Primary Path: When either a new meeting room or restaurant is available, Staff can create it on the system inserting a name, type (Meeting Room or Restaurant), and the capacity.
+* Exception Path 1: Facility resource name should be unique, therefore it cannot insert a name that is already registered on the system.
+
+### Searching/Booking Facilities (Meeting Rooms and Restaurant)
+* Actors: Staff
+* Preconditions: Customer must have an active reservation for the date.
+* Postcondition: Customer has a reservation to use a facility. 
+* Primary Path: After customer request, Staff searches for facilities, defining search filters like schedule, capacity, and facility type. List of facilities available by type is displayed, to which user selects “Book” option, and submits. New reservation information is now listed on user’s profile.
+* Exception Path 1: User browses search and does not find facilities available for the desired schedule.
 * Exception Path 2: After a successful reservation, user selects the Cancel Booking option in the reservation information screen, removing the entry.
 
 ***
 
-### Register Check-in/Check-out/Register Payment (Features - Manage Bookings)
+### Generate Invoice
 * Actors: Staff.
-* Preconditions: Corresponding customer has to have an active reservation. 
-* Postcondition: Reservation status updated.
-* Primary Path: Customer requests staff for check-in/check-out/register payment. Staff (user) searches for active reservations and updates status, including detailed information. Before check-out, system checks an additional rule to ensure payment has been registered.
-* Exception Path: Customer requests check-out before registering payment. Staff (user) is not allowed to register check-out.
+* Preconditions: Customer has an active reservation with payment pending.
+* Postcondition: Customer invoice generated.
+* Primary Path: Customer requests staff for an invoice. Staff (user) searches for active reservations and selects the Generate Invoice option, inputting the province. The system generates an invoice with calculated tax information.
 
-***
-
-### Manage Rooms, Amenities, Room Types, Bookings (Features - Room Management / RoomType Management / Manage Bookings)
-* Actors: Staff.
-* Preconditions: User logged in with account possessing staff/admin privileges.
-* Postcondition: Entries from system edited.
-* Primary Path: Staff accesses interface to edit or consult entries from the system. Staff adds or edits rooms, amenities and bookings.
-***
-
-### File Systems Connection - Hotel Room Photo Upload
-* Actors: Staff.
-* Preconditions: User logged in with account possessing staff/admin privileges.
-* Postcondition: Photo added to a RoomType in the system.
-* Primary Path: Staff accesses Manage RoomType interface. Staff uploads a photo from File System and the system registers it for a Room Type.
 
 ***
 
