@@ -54,7 +54,7 @@ Test edits values on the first entry on the database, asserting that the informa
 * Primary Path: When a new meeting room or restaurant is available, Staff can create it on the system inserting a name, type (Meeting Room or Restaurant), and the capacity.
 * Exception Path 1: Facility resource name should be unique, therefore it cannot insert a name that is already registered on the system.
 
-### Searching/Booking Facilities (Meeting Rooms and Restaurant)
+### Booking Facilities Management (Meeting Rooms and Restaurant)
 * Actors: Staff
 * Preconditions: Customer must have an active reservation for the date.
 * Postcondition: Customer has a reservation to use a facility. 
