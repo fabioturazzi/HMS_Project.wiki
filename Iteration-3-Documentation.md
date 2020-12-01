@@ -70,6 +70,10 @@ Test edits values on the first entry on the database, asserting that the informa
 * Postcondition: Customer invoice generated.
 * Primary Path: Customer requests staff for an invoice. Staff (user) searches for active reservations and selects the Generate Invoice option, inputting the province. The system generates an invoice with calculated tax information.
 
+## Iteration 4 - Maintenance Planning
+### Find below the link to the Iteration 4 - Maintenance Planning Wiki page.
+https://github.com/fabioturazzidouglas/Hackermen_Project/wiki/Iteration-4---Maintenance-Planning
+
 
 ***
 
