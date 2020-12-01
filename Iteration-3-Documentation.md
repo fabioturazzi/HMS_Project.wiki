@@ -13,14 +13,18 @@ This documentation covers:
 ***
 
 ## Iteration 3 - Developed Features
-<!--![Iteration 2 - Features](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/Schedule/ProjectSchedule-Iteration2.jpeg?raw=true)-->
+![Iteration 3 - Features](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%203/Features/DevelopedFeatures.jpg?raw=true)
 
 ***
 
 ## Iteration 3 - Manual Blackbox Tests
 Following table provides a description about the tests that we performed for all the features and also how to perform manual tests on Hotel Management System.
 
-<!--![Booking Room Sequence Diagram](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/SequenceDiagrams/SD-BookingRoom.jpg?raw=true)-->
+![Manual Blackbox Testing 1](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%203/ManualBBTesting/ManualBlackBoxTesting-it1-page-001.jpg?raw=true)
+
+![Manual Blackbox Testing 2](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%203/ManualBBTesting/ManualBlackBoxTesting-it2-page-002.jpg?raw=true)
+
+![Manual Blackbox Testing 3](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%203/ManualBBTesting/ManualBlackBoxTesting-it3-page-003.jpg?raw=true)
 
 ***
 
