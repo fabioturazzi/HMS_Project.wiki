@@ -50,8 +50,8 @@ Following images provide an overview for automated blackbox tests developed to c
 ### Facilities Management (Meeting Rooms and Restaurant)
 * Actors: Staff
 * Precondition: Staff must be logged in the system.
-* Postcondition: Either new meeting Room or Restaurant created on the system OR a desired alteration on an existing facility resource (Meeting Room or Restaurant)
-* Primary Path: When either a new meeting room or restaurant is available, Staff can create it on the system inserting a name, type (Meeting Room or Restaurant), and the capacity.
+* Postcondition: A new meeting Room or Restaurant created on the system OR a desired alteration on an existing facility resource (Meeting Room or Restaurant)
+* Primary Path: When a new meeting room or restaurant is available, Staff can create it on the system inserting a name, type (Meeting Room or Restaurant), and the capacity.
 * Exception Path 1: Facility resource name should be unique, therefore it cannot insert a name that is already registered on the system.
 
 ### Searching/Booking Facilities (Meeting Rooms and Restaurant)
