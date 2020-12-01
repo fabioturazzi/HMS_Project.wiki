@@ -12,12 +12,12 @@ This documentation covers:
 ## Maintenance Tasks
 The tasks selected for this process were categorized regarding their refactoring focus and support category. The complete list of tasks can be seen in the table below:
 
-![Maintenance Activities Table](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%204/Maintenance.png)
+![Maintenance Activities Table](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%204/Maint%20Schedule.jpg?raw=true)
 
 ## Planned Schedule
 All Maintenance tasks were distributed in sprints throughout a 5 week period, considering their hour estimation to divide the work volume evenly. The planned schedule can be seen in the Gantt chart below:
 
-PHOTO OF THE GANTT CHART
+![Maintenance Gantt](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%204/Gantt%20Chart.jpg?raw=true)
 
 ## Forward Engineering
 The developed Management System is ready for deployment, but there is always room for improvement. In addition to the changes listed for this Maintenance Iteration, our team also reflected on future improvements for the project, considering the next 3-year span.
