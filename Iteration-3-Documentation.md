@@ -2,7 +2,7 @@
 
 # Hackermen Iteration 3 - Documentation
 This page is dedicated to the documentation from the second release of Hackermen Hotel Management System. Access the video describing all our use cases in the link below:
-* LINK TO ITERATION 3 VIDEO
+* https://youtu.be/IrMnxyGr_vQ
 
 This documentation covers:
 * Developed Features
@@ -17,7 +17,7 @@ This documentation covers:
 ***
 
 ## Iteration 3 - Manual Blackbox Tests
-Following table provides a description about the tests that we performed for all the features and also how to perform manual tests on Hotel Management System.
+The following table provides a description of the tests that we performed for all the features and also how to perform manual tests on Hotel Management System.
 
 ![Manual Blackbox Testing 1](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%203/ManualBBTesting/Blackbox%20Testing.jpg?raw=true)
 
