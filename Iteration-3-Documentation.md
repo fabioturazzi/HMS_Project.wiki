@@ -8,6 +8,7 @@ This documentation covers:
 * Developed Features
 * Complete Use cases
 * Manual Blackbox Testing
+* A link to our Iteration 4 Wiki Page, detailing our planning for future Maintenance
 
 ***
 
