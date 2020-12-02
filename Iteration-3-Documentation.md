@@ -21,7 +21,7 @@ Following table provides a description about the tests that we performed for all
 
 ![Manual Blackbox Testing 1](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%203/ManualBBTesting/Blackbox%20Testing.jpg?raw=true)
 
-### Also, find attached the pdf version of the Manual Blackbox Testing
+### Also, find attached a pdf version of the Manual Blackbox Testing
 [Manual Blackbox Testing PDF](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%203/ManualBBTesting/ManualBBTesting.pdf "Manual Blackbox Testing PDF")
 
 
