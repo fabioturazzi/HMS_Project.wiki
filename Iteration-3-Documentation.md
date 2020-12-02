@@ -8,7 +8,6 @@ This documentation covers:
 * Developed Features
 * Complete Use cases
 * Manual Blackbox Testing
-* Automated Blackbox Testing
 
 ***
 
