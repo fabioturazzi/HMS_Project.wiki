@@ -28,7 +28,7 @@ A dedicated team will be set in place to handle customer communications, with al
 
 ### Technology Migration
 Considering recent trends in the industry, we plan to migrate the application away from Spring. The SpringBoot development was crucial to gather insights throughout development and better understand a web application's structure, but this comes at the cost of processing.
-After a proofing period, we intend to implement a new version of the application using a JavaScript-based stack, separating the frontend and backend layers by migrating to technologies such as Express.js, React, and Sequelize for a faster and more scalable application. In the following 2 months, our team will undergo a new planning stage, laying the groundwork for these changes in the following year.
+After a proofing period, we intend to implement a new version of the application using a JavaScript-based stack, separating the frontend and backend layers migrating to technologies such as Express.js, React, and Sequelize for a faster and more scalable application. In the following 2 months, our team will undergo a new planning stage, laying the groundwork for these changes in the following year.
 
 ### Mobile Application
 Also with modern trends in mind, the team plans to develop a mobile version for this application, contemplating both Android, iOS, and other relevant alternatives identified in the planning phase. This stage will begin after the technology migration, and initial estimations identify a 6-month implementation period.
