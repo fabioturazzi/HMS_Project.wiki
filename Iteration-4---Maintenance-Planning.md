@@ -28,7 +28,7 @@ A dedicated team will be set in place to handle customer communications, with al
 
 ### Technology Migration
 Considering recent trends in the industry, we plan to migrate the application away from Spring. The SpringBoot development was crucial to gather insights throughout development and better understand a web application's structure, but this comes at the cost of processing.
-After a proofing period, we intend to implement a new version of the application using a JavaScript-based stack, migrating to technologies such as Express.js and Sequelize for a faster and more scalable application. In the following 2 months, our team will undergo a new planning stage, laying the groundwork for these changes in the following year.
+After a proofing period, we intend to implement a new version of the application using a JavaScript-based stack, migrating to technologies such as Express.js, React, and Sequelize for a faster and more scalable application. In the following 2 months, our team will undergo a new planning stage, laying the groundwork for these changes in the following year.
 
 ### Mobile Application
 Also with modern trends in mind, the team plans to develop a mobile version for this application, contemplating both Android, iOS, and other relevant alternatives identified in the planning phase. This stage will begin after the technology migration, and initial estimations identify a 6-month implementation period.
@@ -36,7 +36,7 @@ Also with modern trends in mind, the team plans to develop a mobile version for 
 ## Reflective Questions - Additional Considerations
 ### How does the Law of continuing change manifested itself in your project?
 This project was intended to emulate real-world professional software development processes and, therefore, many similarities can be found with common situations faced today. As a system that proposes to keep competitive and relevant in the market, constant improvement becomes necessary.
-The most notable example of this occurred during the development process, in which many necessities were identified and implemented. This effect tends to be exacerbated in the following years, considering the additional changes planned in this document.
+The most notable example of this occurred during the development process, in which many new necessities were identified and implemented as we added new features and functionalities. Because of this, new necessities that were identified motivated us to keep revisiting and improving previously developed features, in order to streamline the application and standardize. This effect tends to be exacerbated in the following years, considering the additional changes planned in this document.
 
 ### How has the Law of increasing complexity manifested itself in your project? Have you ever thought about the increasing complexity prior to this exercise?
 The changes implemented in the project ultimately increased its complexity in comparison with the initially planned scope. In order to remedy part of this impact, constant change and optimization had to be implemented in parallel, ensuring the different modules and ideas were better accommodated by the system. 
