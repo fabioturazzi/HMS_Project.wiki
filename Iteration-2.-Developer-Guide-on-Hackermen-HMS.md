@@ -19,4 +19,4 @@
 ![](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/Iteration%202/DevStepByStep/Slide9.PNG)
 
 ### Link for SQL file
-[SQL file](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/DB%20Model/SQL%20Insert%20Statements_v6.txt "SQL file")
+[SQL file](https://github.com/fabioturazzidouglas/Hackermen_Project/blob/master/wikiImages/DB%20Model/SQL%20Insert%20Statements_v7.txt "SQL file")
